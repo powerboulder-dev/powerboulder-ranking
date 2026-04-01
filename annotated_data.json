@@ -1,0 +1,2484 @@
+[
+  {
+    "video_id": "-oezAIDQpyg",
+    "title": "Eskalation im Steinbock! Boulder-Battle der Extraklasse! Episode 95",
+    "published_at": "2026-03-28T17:00:00Z",
+    "view_count": 328,
+    "like_count": 24,
+    "comment_count": 12,
+    "participants": [
+      "Richi",
+      "Alex",
+      "Andre",
+      "Pedro"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Yellow",
+        "performances": {
+          "Richi": "Top",
+          "Tasso": "Flash",
+          "Andre": "Flash",
+          "Pedro": "Flash"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Yellow",
+        "performances": {
+          "Richi": "Top",
+          "Tasso": "Top",
+          "Andre": "Fail",
+          "Pedro": "Top"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Blue",
+        "performances": {
+          "Richi": "Flash",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Pedro": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Black",
+        "performances": {
+          "Richi": "Top",
+          "Tasso": "Top",
+          "Andre": "Top",
+          "Pedro": "Flash"
+        }
+      }
+    ],
+    "location": {
+      "gym": "der Steinbock Nuremberg",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "wP35PjjFjnw",
+    "title": "Erlangen Bouldering: Aesthetic Session, 100% FLOW in Episode 94",
+    "published_at": "2026-03-21T17:01:21Z",
+    "view_count": 623,
+    "like_count": 32,
+    "comment_count": 19,
+    "participants": [
+      "Richi",
+      "Tasso",
+      "Andre",
+      "Pedro"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Red",
+        "performances": {
+          "Richi": "Flash",
+          "Tasso": "Top",
+          "Andre": "Fail",
+          "Pedro": "Flash"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Blue",
+        "performances": {
+          "Richi": "Top",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Pedro": "Flash"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Red",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Pedro": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "White",
+        "performances": {
+          "Richi": "Top",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Pedro": "Flash"
+        }
+      }
+    ],
+    "location": {
+      "gym": "der Steinbock Erlangen",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "72wy8TEdE9o",
+    "title": "Bouldern in Tokio 🇯🇵! So krass sind Japans Kletterhallen!",
+    "published_at": "2026-03-14T17:00:09Z",
+    "view_count": 563,
+    "like_count": 32,
+    "comment_count": 24,
+    "participants": [
+      "Tasso"
+    ],
+    "boulders": [],
+    "location": {
+      "gym": "None",
+      "country": "Japan"
+    },
+    "is_event": false,
+    "remove_from_elo": true,
+    "annotated": true
+  },
+  {
+    "video_id": "Lu0ZoJfJJIg",
+    "title": "Bouldering in Bangkok BEST GYM? BALANCE PRIME TOP or FLOP ?",
+    "published_at": "2026-03-07T17:00:28Z",
+    "view_count": 500,
+    "like_count": 24,
+    "comment_count": 19,
+    "participants": [
+      "Tasso"
+    ],
+    "boulders": [],
+    "location": {
+      "gym": "None",
+      "country": "Thailand"
+    },
+    "is_event": false,
+    "remove_from_elo": true,
+    "annotated": true
+  },
+  {
+    "video_id": "IIDkgXJCLKo",
+    "title": "Warum BOULDERN im Café Kraft uns immer wieder zerstört! | Episode 90",
+    "published_at": "2026-02-28T17:00:25Z",
+    "view_count": 641,
+    "like_count": 29,
+    "comment_count": 15,
+    "participants": [
+      "Richi",
+      "Tasso",
+      "Pedro"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Purple",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Pedro": "Fail"
+        }
+      },
+      {
+        "difficulty": "5",
+        "color": "Blue",
+        "performances": {
+          "Richi": "Flash",
+          "Tasso": "Flash",
+          "Pedro": "Flash"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Red",
+        "performances": {
+          "Richi": "Top",
+          "Tasso": "Fail",
+          "Pedro": "Top"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Blue",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Pedro": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Blue",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Pedro": "Fail"
+        }
+      },
+      {
+        "difficulty": "5",
+        "color": "Yellow",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Flash",
+          "Pedro": "Flash"
+        }
+      }
+    ],
+    "location": {
+      "gym": "CafeKraft",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "_vADiC7MZaI",
+    "title": "Das hätten wir niemals gedacht: Das 1000 Abonnenten Spezial! In der Frankenjura Academy!",
+    "published_at": "2026-02-21T17:00:57Z",
+    "view_count": 694,
+    "like_count": 50,
+    "comment_count": 23,
+    "participants": [
+      "Richi",
+      "Tasso",
+      "Andre",
+      "Moritz",
+      "Pedro"
+    ],
+    "boulders": [
+      {
+        "difficulty": "7",
+        "color": null,
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Moritz": "Fail",
+          "Pedro": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Green",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Top",
+          "Moritz": "Flash",
+          "Pedro": "Fail"
+        }
+      },
+      {
+        "difficulty": "7",
+        "color": "Green",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Moritz": "Flash",
+          "Pedro": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Red",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Moritz": "Fail",
+          "Pedro": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Blue",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Moritz": "Top",
+          "Pedro": "Top"
+        }
+      }
+    ],
+    "location": {
+      "gym": "Frankenjura Academy",
+      "country": "Germany"
+    },
+    "is_event": true,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "tRA0D4nh-fU",
+    "title": "Haben wir eine Chance?! Boulder Bundesliga 2025  vs PowerBoulder!",
+    "published_at": "2026-02-14T17:01:24Z",
+    "view_count": 396,
+    "like_count": 27,
+    "comment_count": 25,
+    "participants": [
+      "Tasso",
+      "Moritz",
+      "Pedro"
+    ],
+    "boulders": [
+      {
+        "difficulty": "5",
+        "color": "Green",
+        "performances": {
+          "Tasso": "Flash",
+          "Moritz": "Flash",
+          "Pedro": "Flash"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "White",
+        "performances": {
+          "Tasso": "Top",
+          "Moritz": "Flash",
+          "Pedro": "Flash"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Green",
+        "performances": {
+          "Tasso": "Top",
+          "Moritz": "Top",
+          "Pedro": "Top"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Yellow",
+        "performances": {
+          "Tasso": "Top",
+          "Moritz": "Top",
+          "Pedro": "Top"
+        }
+      },
+      {
+        "difficulty": "5",
+        "color": "Black",
+        "performances": {
+          "Tasso": "Fail",
+          "Moritz": "Top",
+          "Pedro": "Top"
+        }
+      }
+    ],
+    "location": {
+      "gym": "Block Helden Erlangen",
+      "country": "Germany"
+    },
+    "is_event": true,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "Ak-aot8r3v8",
+    "title": "Brutale E4 Boulder Session - Schaffen WIR die Top´s ? Boulder-Vlog 87",
+    "published_at": "2026-02-07T17:00:12Z",
+    "view_count": 619,
+    "like_count": 28,
+    "comment_count": 21,
+    "participants": [
+      "Richi",
+      "Alex",
+      "Tasso",
+      "Pedro"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "White",
+        "performances": {
+          "Richi": "Fail",
+          "Alex": "Flash",
+          "Tasso": "Fail",
+          "Pedro": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Red",
+        "performances": {
+          "Richi": "Top",
+          "Alex": "Top",
+          "Tasso": "Top",
+          "Pedro": "Top"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Red",
+        "performances": {
+          "Richi": "Top",
+          "Alex": "Top",
+          "Tasso": "Top",
+          "Pedro": "Fail"
+        }
+      }
+    ],
+    "location": {
+      "gym": "e4",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "S88X9RYr_HU",
+    "title": "Entsptannte Runde? Wir wollten nur bouldern… dann ist DAS passiert ‍️",
+    "published_at": "2026-01-31T17:00:46Z",
+    "view_count": 4011,
+    "like_count": 22,
+    "comment_count": 13,
+    "participants": [
+      "Tasso",
+      "Andre"
+    ],
+    "boulders": [],
+    "location": {
+      "gym": "der Steinbock Erlangen",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": true,
+    "annotated": true
+  },
+  {
+    "video_id": "5OpQetm1gN4",
+    "title": "Bouldern in Zirndorf  - ist es komplett SCHIEFGEANGEN ?‍️",
+    "published_at": "2026-01-24T17:00:07Z",
+    "view_count": 4089,
+    "like_count": 30,
+    "comment_count": 22,
+    "participants": [
+      "Richi",
+      "Tasso",
+      "Andre",
+      "Pedro"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Lila",
+        "performances": {
+          "Richi": "Flash",
+          "Tasso": "Top",
+          "Andre": "Top",
+          "Pedro": "Top"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Blue",
+        "performances": {
+          "Richi": "Flash",
+          "Tasso": "Top",
+          "Andre": "Fail",
+          "Pedro": "Top"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "White",
+        "performances": {
+          "Richi": "Top",
+          "Tasso": "Flash",
+          "Andre": "Flash",
+          "Pedro": "Flash"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Green",
+        "performances": {
+          "Richi": "Flash",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Pedro": "Top"
+        }
+      }
+    ],
+    "location": {
+      "gym": "der Steinbock Zindorf",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "vPlzqtgQSQc",
+    "title": "BACK am KILTERBOARD! Wer PERFORMT und wer VERLIERT?",
+    "published_at": "2026-01-17T17:01:25Z",
+    "view_count": 785,
+    "like_count": 23,
+    "comment_count": 15,
+    "participants": [
+      "Tasso",
+      "Andre",
+      "Seiko"
+    ],
+    "boulders": [],
+    "location": {
+      "gym": "Kilterboard",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": true,
+    "annotated": true
+  },
+  {
+    "video_id": "7TBn3gTPNGQ",
+    "title": "Brutale Wände & Emotionen: Erste Boulder-Session 2026! (Episode 83)",
+    "published_at": "2026-01-10T17:00:09Z",
+    "view_count": 2869,
+    "like_count": 34,
+    "comment_count": 22,
+    "participants": [
+      "Richi",
+      "Tasso",
+      "Andre"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Red",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Top",
+          "Andre": "Flash"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Yellow",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "White",
+        "performances": {
+          "Richi": "Flash",
+          "Tasso": "Fail",
+          "Andre": "Fail"
+        }
+      }
+    ],
+    "location": {
+      "gym": "der Steinbock Nuremberg",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "hT0wdfNzqXY",
+    "title": "Erste Folge 2026  Bouldern im World’s Biggest Climbing Gym!",
+    "published_at": "2026-01-03T17:01:13Z",
+    "view_count": 523,
+    "like_count": 33,
+    "comment_count": 13,
+    "participants": [
+      "Richi",
+      "Alex",
+      "Tasso"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Green",
+        "performances": {
+          "Richi": "Fail",
+          "Alex": "Flash",
+          "Tasso": "Top"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Yellow",
+        "performances": {
+          "Richi": "Flash",
+          "Alex": "Flash",
+          "Tasso": "Top"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "White",
+        "performances": {
+          "Richi": "Top",
+          "Alex": "Top",
+          "Tasso": "Top"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Red",
+        "performances": {
+          "Richi": "Flash",
+          "Alex": "Flash",
+          "Tasso": "Flash"
+        }
+      }
+    ],
+    "location": {
+      "gym": "Block Helden Erlangen",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "jdF5G9GvjOQ",
+    "title": "DIE LETZTE EPISODE?! Finale im Steinbock Erlangen, wer wird gewinnen ?",
+    "published_at": "2025-12-27T17:01:14Z",
+    "view_count": 395,
+    "like_count": 28,
+    "comment_count": 17,
+    "participants": [
+      "Richi",
+      "Alex",
+      "Tasso",
+      "Andre",
+      "Koray"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Blue",
+        "performances": {
+          "Richi": "Fail",
+          "Alex": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Black",
+        "performances": {
+          "Richi": "Fail",
+          "Alex": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Green",
+        "performances": {
+          "Richi": "Fail",
+          "Alex": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "5",
+        "color": "Green",
+        "performances": {
+          "Richi": "Flash",
+          "Alex": "Top",
+          "Tasso": "Fail",
+          "Andre": "Top",
+          "Koray": "Fail"
+        }
+      }
+    ],
+    "location": {
+      "gym": "der Steinbock Erlangen",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "HP182h34jtw",
+    "title": "4 Freunde, eine Halle – Bouldern im CafeKraft!  (Vlog 80)",
+    "published_at": "2025-12-20T17:00:28Z",
+    "view_count": 507,
+    "like_count": 29,
+    "comment_count": 21,
+    "participants": [
+      "Alex",
+      "Tasso",
+      "Andre",
+      "Seiko"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Black",
+        "performances": {
+          "Alex": "Top",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Seiko": "Top"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Black",
+        "performances": {
+          "Alex": "Top",
+          "Tasso": "Fail",
+          "Andre": "Top",
+          "Seiko": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Orange",
+        "performances": {
+          "Alex": "Flash",
+          "Tasso": "Fail",
+          "Andre": "Top",
+          "Seiko": "Top"
+        }
+      }
+    ],
+    "location": {
+      "gym": "CafeKraft",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "Aj5cDR-jjvI",
+    "title": "3 BOULDER - 5 Athleten - Wer zerbricht zuerst?! PowerBoulder im E4! (EP. 79)",
+    "published_at": "2025-12-13T17:00:16Z",
+    "view_count": 846,
+    "like_count": 30,
+    "comment_count": 17,
+    "participants": [
+      "Richi",
+      "Alex",
+      "Tasso",
+      "Andre",
+      "Seiko"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Green",
+        "performances": {
+          "Richi": "Top",
+          "Alex": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Top",
+          "Seiko": "Flash"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Green",
+        "performances": {
+          "Richi": "Top",
+          "Alex": "Flash",
+          "Tasso": "Fail",
+          "Andre": "Top",
+          "Seiko": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Red",
+        "performances": {
+          "Richi": "Fail",
+          "Alex": "Flash",
+          "Tasso": "Top",
+          "Andre": "Fail",
+          "Seiko": "Fail"
+        }
+      }
+    ],
+    "location": {
+      "gym": "e4",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "WrB1SUCx02c",
+    "title": "Wir dachten, das wäre leicht... Schaffen WIR das?",
+    "published_at": "2025-12-06T17:00:53Z",
+    "view_count": 1360,
+    "like_count": 32,
+    "comment_count": 18,
+    "participants": [
+      "Tasso",
+      "Andre",
+      "Moritz"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Green",
+        "performances": {
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Moritz": "Flash"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Red",
+        "performances": {
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Moritz": "Top"
+        }
+      }
+    ],
+    "location": {
+      "gym": "der Steinbock Erlangen",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "JkXshTZnTH0",
+    "title": "Er ist ZURÜCK?! Wird er ein Comeback schaffen ? Bouldern mit der CREW!",
+    "published_at": "2025-11-29T17:00:26Z",
+    "view_count": 2414,
+    "like_count": 38,
+    "comment_count": 17,
+    "participants": [
+      "Richi",
+      "Tasso",
+      "Andre",
+      "Moritz",
+      "Seiko"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Yellow",
+        "performances": {
+          "Richi": "Flash",
+          "Tasso": "Flash",
+          "Andre": "Flash",
+          "Moritz": "Flash",
+          "Seiko": "Flash"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Red",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Top",
+          "Andre": "Top",
+          "Moritz": "Top",
+          "Seiko": "Top"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Pink",
+        "performances": {
+          "Richi": "Fail",
+          "Alex": "Fail",
+          "Tasso": "Fail",
+          "Moritz": "Top",
+          "Seiko": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Red",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Moritz": "Top",
+          "Seiko": "Fail"
+        }
+      }
+    ],
+    "location": {
+      "gym": "der Steinbock Nuremberg",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "t4LvAuNonVU",
+    "title": "BOULDERHALLE bricht uns... PowerBoulder gehen CRASHOUT!",
+    "published_at": "2025-11-22T17:01:33Z",
+    "view_count": 5229,
+    "like_count": 32,
+    "comment_count": 16,
+    "participants": [
+      "Richi",
+      "Tasso",
+      "Andre",
+      "Koray"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Black",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "5",
+        "color": "Blue",
+        "performances": {
+          "Richi": "Flash",
+          "Tasso": "Flash",
+          "Andre": "Flash",
+          "Koray": "Flash"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Black",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Purple",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Top",
+          "Andre": "Top",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "5",
+        "color": "Red",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Flash",
+          "Koray": "Fail"
+        }
+      }
+    ],
+    "location": {
+      "gym": "der Steinbock Zindorf",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "uMzGwhZDJLk",
+    "title": "V2 in my GYM BRO -  FIRST TIME KILTER Board",
+    "published_at": "2025-11-15T17:01:35Z",
+    "view_count": 4182,
+    "like_count": 32,
+    "comment_count": 24,
+    "participants": [
+      "Tasso",
+      "Seiko"
+    ],
+    "boulders": [],
+    "location": {
+      "gym": "der Steinbock Erlangen",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": true,
+    "annotated": true
+  },
+  {
+    "video_id": "vYky_5mD4Cg",
+    "title": "Die ABSOLUTE ÜBERRASCHUNG: Was noch NIE passiert ist! PowerBoulder im E4",
+    "published_at": "2025-11-08T17:01:36Z",
+    "view_count": 9183,
+    "like_count": 34,
+    "comment_count": 19,
+    "participants": [
+      "Richi",
+      "Tasso",
+      "Andre",
+      "Seiko",
+      "Koray"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Blue",
+        "performances": {
+          "Richi": "Top",
+          "Tasso": "Top",
+          "Andre": "Flash",
+          "Seiko": "Top",
+          "Koray": "Top"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Green",
+        "performances": {
+          "Richi": "Flash",
+          "Tasso": "Fail",
+          "Andre": "Top",
+          "Seiko": "Flash",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Yellow",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Seiko": "Fail",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Black",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Seiko": "Fail",
+          "Koray": "Fail"
+        }
+      }
+    ],
+    "location": {
+      "gym": "e4",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "eqDgdq9f4Cg",
+    "title": "ABSOLUT KRANK!  Halloween BOULDER-WAHNSINN! EXTREME Challenges & KOSTÜME!",
+    "published_at": "2025-11-01T19:04:48Z",
+    "view_count": 4276,
+    "like_count": 20,
+    "comment_count": 12,
+    "participants": [
+      "Tasso",
+      "Andre",
+      "Koray"
+    ],
+    "boulders": [],
+    "location": {
+      "gym": "CafeKraft",
+      "country": "Germany"
+    },
+    "is_event": true,
+    "remove_from_elo": true,
+    "annotated": true
+  },
+  {
+    "video_id": "_GscJstiClw",
+    "title": "4 POWERBOULDER VS. STEINBOCK ERLANGEN! Wir knacken die 6er ?",
+    "published_at": "2025-10-25T16:01:04Z",
+    "view_count": 6391,
+    "like_count": 31,
+    "comment_count": 22,
+    "participants": [
+      "Richi",
+      "Tasso",
+      "Andre",
+      "Seiko"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Blue",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Seiko": "Flash"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Green",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Top",
+          "Seiko": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Pink",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Seiko": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Green",
+        "performances": {
+          "Richi": "Flash",
+          "Tasso": "Flash",
+          "Andre": "Fail",
+          "Seiko": "Flash"
+        }
+      }
+    ],
+    "location": {
+      "gym": "der Steinbock Erlangen",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "eHL3E0RiXaE",
+    "title": "BACK in TOWN - Erste Session nach dem Boulder EVENT !",
+    "published_at": "2025-10-18T16:01:05Z",
+    "view_count": 5451,
+    "like_count": 27,
+    "comment_count": 25,
+    "participants": [
+      "Richi",
+      "Alex",
+      "Tasso",
+      "Andre",
+      "Seiko",
+      "Koray"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Blue",
+        "performances": {
+          "Richi": "Fail",
+          "Alex": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Seiko": "Fail",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Red",
+        "performances": {
+          "Richi": "Flash",
+          "Alex": "Flash",
+          "Tasso": "Fail",
+          "Andre": "Top",
+          "Seiko": "Flash",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Red",
+        "performances": {
+          "Richi": "Top",
+          "Alex": "Flash",
+          "Tasso": "Fail",
+          "Andre": "Top",
+          "Seiko": "Flash",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Blue",
+        "performances": {
+          "Richi": "Fail",
+          "Alex": "Top",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Seiko": "Top",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Yellow",
+        "performances": {
+          "Richi": "Fail",
+          "Alex": "Flash",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Seiko": "Fail",
+          "Koray": "Fail"
+        }
+      }
+    ],
+    "location": {
+      "gym": "CafeKraft",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "Ouxs91DMZGc",
+    "title": "Wir besuchen das GRÖSSTE Boulder Event Deutschlands - Part 2",
+    "published_at": "2025-10-13T16:00:43Z",
+    "view_count": 3676,
+    "like_count": 37,
+    "comment_count": 22,
+    "participants": [
+      "Alex",
+      "Tasso",
+      "Moritz"
+    ],
+    "boulders": [],
+    "location": {
+      "gym": "urban apes Fhain Berlin",
+      "country": "Germany"
+    },
+    "is_event": true,
+    "remove_from_elo": true,
+    "annotated": true
+  },
+  {
+    "video_id": "2Z2Wks5XphI",
+    "title": "Bayern trifft Berlin – wir testen die krasseste Boulderhallen Urban Apes! PART 1",
+    "published_at": "2025-10-11T10:00:06Z",
+    "view_count": 4079,
+    "like_count": 32,
+    "comment_count": 22,
+    "participants": [
+      "Alex",
+      "Tasso",
+      "Moritz"
+    ],
+    "boulders": [],
+    "location": {
+      "gym": "urban apes Fhain Berlin",
+      "country": "Germany"
+    },
+    "is_event": true,
+    "remove_from_elo": true,
+    "annotated": true
+  },
+  {
+    "video_id": "PRrcposHisI",
+    "title": "Kaum zu glauben: From Impossible to Possible  | Boulder-Session Episode 71",
+    "published_at": "2025-10-04T10:00:42Z",
+    "view_count": 942,
+    "like_count": 27,
+    "comment_count": 19,
+    "participants": [
+      "Alex",
+      "Tasso",
+      "Andre",
+      "Moritz",
+      "Koray"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Black",
+        "performances": {
+          "Alex": "Flash",
+          "Tasso": "Top",
+          "Andre": "Fail",
+          "Moritz": "Flash",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Black",
+        "performances": {
+          "Alex": "Flash",
+          "Tasso": "Top",
+          "Andre": "Top",
+          "Moritz": "Flash",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Yellow",
+        "performances": {
+          "Alex": "Flash",
+          "Tasso": "Top",
+          "Andre": "Fail",
+          "Moritz": "Top",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "White",
+        "performances": {
+          "Alex": "Flash",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Moritz": "Flash",
+          "Koray": "Fail"
+        }
+      }
+    ],
+    "location": {
+      "gym": "der Steinbock Nuremberg",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "Wq92tw21K6k",
+    "title": "Final Round ! Woche 4 Bouldering Competition – Epic Climbing Highlights",
+    "published_at": "2025-09-27T10:00:46Z",
+    "view_count": 894,
+    "like_count": 26,
+    "comment_count": 26,
+    "participants": [
+      "Richi",
+      "Alex",
+      "Tasso",
+      "Andre",
+      "Moritz",
+      "Koray"
+    ],
+    "boulders": [
+      {
+        "difficulty": "5",
+        "color": "Green",
+        "performances": {
+          "Richi": "Flash",
+          "Alex": "Flash",
+          "Tasso": "Top",
+          "Andre": "Flash",
+          "Moritz": "Flash",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "5",
+        "color": "Green",
+        "performances": {
+          "Richi": "Flash",
+          "Alex": "Flash",
+          "Tasso": "Top",
+          "Andre": "Flash",
+          "Moritz": "Flash",
+          "Koray": "Top"
+        }
+      },
+      {
+        "difficulty": "5",
+        "color": "White",
+        "performances": {
+          "Richi": "Flash",
+          "Alex": "Flash",
+          "Tasso": "Top",
+          "Andre": "Top",
+          "Moritz": "Flash",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "White",
+        "performances": {
+          "Richi": "Fail",
+          "Alex": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Moritz": "Fail",
+          "Koray": "Fail"
+        }
+      }
+    ],
+    "location": {
+      "gym": "der Steinbock Zindorf",
+      "country": "Germany"
+    },
+    "is_event": true,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "tw29CdSDc1s",
+    "title": "Unleashing my inner Steinbock  – Get High Week 3 in Erlangen!",
+    "published_at": "2025-09-20T10:01:29Z",
+    "view_count": 327,
+    "like_count": 25,
+    "comment_count": 9,
+    "participants": [
+      "Tasso",
+      "Andre"
+    ],
+    "boulders": [],
+    "location": {
+      "gym": "der Steinbock Erlangen",
+      "country": "Germany"
+    },
+    "is_event": true,
+    "remove_from_elo": true,
+    "annotated": true
+  },
+  {
+    "video_id": "IOYl1AM4x-0",
+    "title": "Boulder-Training im Cafe Kraft mit den PowerBoulder!  Chaos-Episode 68",
+    "published_at": "2025-09-15T16:00:26Z",
+    "view_count": 1357,
+    "like_count": 37,
+    "comment_count": 14,
+    "participants": [
+      "Tasso",
+      "Andre",
+      "Moritz"
+    ],
+    "boulders": [],
+    "location": {
+      "gym": "CafeKraft",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": true,
+    "annotated": true
+  },
+  {
+    "video_id": "-pO-zkRIw0Q",
+    "title": "GET HIGH – Week 1 startet wild im Steinbock!",
+    "published_at": "2025-09-06T09:00:00Z",
+    "view_count": 1500,
+    "like_count": 25,
+    "comment_count": 13,
+    "participants": [
+      "Alex",
+      "Tasso",
+      "Moritz"
+    ],
+    "boulders": [],
+    "location": {
+      "gym": "der Steinbock Zindorf",
+      "country": "Germany"
+    },
+    "is_event": true,
+    "remove_from_elo": true,
+    "annotated": true
+  },
+  {
+    "video_id": "lZ4aX7zyjSI",
+    "title": "Climbing Adventure  Boulder Training in der geheimen Halle?!",
+    "published_at": "2025-08-30T09:01:08Z",
+    "view_count": 385,
+    "like_count": 31,
+    "comment_count": 17,
+    "participants": [
+      "Richi",
+      "Tasso",
+      "Andre",
+      "Koray"
+    ],
+    "boulders": [],
+    "location": {
+      "gym": "Boulderia GmbH",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": true,
+    "annotated": true
+  },
+  {
+    "video_id": "MpS_M83vnQw",
+    "title": "Climber Adventure | Steinbock Boulder Gym – Kann ich mithalten?",
+    "published_at": "2025-08-23T09:00:26Z",
+    "view_count": 806,
+    "like_count": 41,
+    "comment_count": 27,
+    "participants": [
+      "Richi",
+      "Tasso",
+      "Andre",
+      "Moritz",
+      "Seiko"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Yellow",
+        "performances": {
+          "Richi": "Top",
+          "Tasso": "Fail",
+          "Andre": "Top",
+          "Moritz": "Flash",
+          "Seiko": "Flash"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": null,
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Moritz": "Fail",
+          "Seiko": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Green",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Moritz": "Flash",
+          "Seiko": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Blue",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Moritz": "Fail",
+          "Seiko": "Fail"
+        }
+      }
+    ],
+    "location": {
+      "gym": "der Steinbock Erlangen",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "_L7CXNLDaVs",
+    "title": "Anfänger vs PowerBoulder – Wer gewinnt das Boulder-Chaos?  | Episode 64 im E4",
+    "published_at": "2025-08-16T09:00:48Z",
+    "view_count": 1219,
+    "like_count": 39,
+    "comment_count": 18,
+    "participants": [
+      "Tasso",
+      "Andre",
+      "Moritz"
+    ],
+    "boulders": [
+      {
+        "difficulty": "5",
+        "color": "Red",
+        "performances": {
+          "Tasso": "Flash",
+          "Andre": "Flash",
+          "Moritz": "Flash"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "White",
+        "performances": {
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Moritz": "Top"
+        }
+      },
+      {
+        "difficulty": "4",
+        "color": "Orange",
+        "performances": {
+          "Tasso": "Flash",
+          "Andre": "Top",
+          "Moritz": "Flash"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Orange",
+        "performances": {
+          "Tasso": "Top",
+          "Andre": "Fail",
+          "Moritz": "Flash"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Orange",
+        "performances": {
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Moritz": "Fail"
+        }
+      }
+    ],
+    "location": {
+      "gym": "e4",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "HxDwiET6hPc",
+    "title": "Wer wird Boulder-Champion?  Kampf um Platz 1 im Steinbock Zirndorf",
+    "published_at": "2025-08-09T09:00:29Z",
+    "view_count": 564,
+    "like_count": 28,
+    "comment_count": 15,
+    "participants": [
+      "Richi",
+      "Alex",
+      "Tasso",
+      "Andre",
+      "Seiko",
+      "Koray"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Purple",
+        "performances": {
+          "Richi": "Flash",
+          "Alex": "Flash",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Seiko": "Fail",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Yellow",
+        "performances": {
+          "Richi": "Flash",
+          "Alex": "Flash",
+          "Tasso": "Top",
+          "Andre": "Top",
+          "Seiko": "Flash",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Green",
+        "performances": {
+          "Richi": "Top",
+          "Alex": "Top",
+          "Tasso": "Top",
+          "Andre": "Fail",
+          "Seiko": "Top",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Blue",
+        "performances": {
+          "Richi": "Flash",
+          "Alex": "Flash",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Seiko": "Fail",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Black",
+        "performances": {
+          "Richi": "Fail",
+          "Alex": "Flash",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Seiko": "Fail",
+          "Koray": "Fail"
+        }
+      }
+    ],
+    "location": {
+      "gym": "der Steinbock Zindorf",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "fzBSnlfspYI",
+    "title": "Get High x Steinbock: Comeback, Kampfgeist & ein Team am Limit!",
+    "published_at": "2025-08-02T09:00:56Z",
+    "view_count": 1152,
+    "like_count": 32,
+    "comment_count": 23,
+    "participants": [
+      "Tasso",
+      "Andre",
+      "Moritz",
+      "Seiko"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Rosa",
+        "performances": {
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Moritz": "Flash",
+          "Seiko": "Top"
+        }
+      },
+      {
+        "difficulty": "5",
+        "color": "Blue",
+        "performances": {
+          "Tasso": "Top",
+          "Andre": "Top",
+          "Moritz": "Flash",
+          "Seiko": "Flash"
+        }
+      },
+      {
+        "difficulty": "5",
+        "color": "Black",
+        "performances": {
+          "Tasso": "Flash",
+          "Andre": "Top",
+          "Moritz": "Flash",
+          "Seiko": "Flash"
+        }
+      },
+      {
+        "difficulty": "5",
+        "color": "Red",
+        "performances": {
+          "Tasso": "Flash",
+          "Andre": "Flash",
+          "Moritz": "Flash",
+          "Seiko": "Flash"
+        }
+      }
+    ],
+    "location": {
+      "gym": "der Steinbock Nuremberg",
+      "country": "Germany"
+    },
+    "is_event": true,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "i34FXbouiZ0",
+    "title": "Vollgas bei GET HIGH! Café Kraft wird zum Limit-Test!",
+    "published_at": "2025-07-26T09:00:57Z",
+    "view_count": 755,
+    "like_count": 31,
+    "comment_count": 20,
+    "participants": [
+      "Richi",
+      "Alex",
+      "Tasso",
+      "Andre",
+      "Seiko"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Red",
+        "performances": {
+          "Richi": "Fail",
+          "Alex": "Flash",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Seiko": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Black",
+        "performances": {
+          "Richi": "Flash",
+          "Alex": "Flash",
+          "Tasso": "Fail",
+          "Andre": "Top",
+          "Seiko": "Flash"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Rosa",
+        "performances": {
+          "Richi": "Fail",
+          "Alex": "Flash",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Seiko": "Fail"
+        }
+      }
+    ],
+    "location": {
+      "gym": "CafeKraft",
+      "country": "Germany"
+    },
+    "is_event": true,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "YbyUay4H4gQ",
+    "title": "Back in Bavaria – Climbing, Fails & Comeback! GET HIGH x Steinbock Nürnberg",
+    "published_at": "2025-07-19T09:45:06Z",
+    "view_count": 573,
+    "like_count": 26,
+    "comment_count": 26,
+    "participants": [
+      "Tasso",
+      "Andre",
+      "Seiko",
+      "Koray"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Green",
+        "performances": {
+          "Tasso": "Flash",
+          "Andre": "Flash",
+          "Seiko": "Flash",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Black",
+        "performances": {
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Seiko": "Top",
+          "Koray": "Fail"
+        }
+      }
+    ],
+    "location": {
+      "gym": "der Steinbock Nuremberg",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "0-ECuG8FJeU",
+    "title": "Bouldern im gemütlichsten Gym ever – mitten auf einer Insel in Japan!",
+    "published_at": "2025-07-12T09:45:00Z",
+    "view_count": 227,
+    "like_count": 20,
+    "comment_count": 12,
+    "participants": [
+      "Tasso",
+      "Symeon"
+    ],
+    "boulders": [],
+    "location": {
+      "gym": "None",
+      "country": "Japan"
+    },
+    "is_event": false,
+    "remove_from_elo": true,
+    "annotated": true
+  },
+  {
+    "video_id": "LpOQNEqD1CM",
+    "title": "B-Pump Ogikubo – Das härteste Boulder-Gym der Welt!? 🇯🇵 Wir testen es als Amateure!",
+    "published_at": "2025-07-05T09:45:01Z",
+    "view_count": 449,
+    "like_count": 28,
+    "comment_count": 14,
+    "participants": [
+      "Tasso",
+      "Symeon"
+    ],
+    "boulders": [],
+    "location": {
+      "gym": "None",
+      "country": "Japan"
+    },
+    "is_event": false,
+    "remove_from_elo": true,
+    "annotated": true
+  },
+  {
+    "video_id": "DSrff_MxV5U",
+    "title": "Bouldering in Tokyo 🇯🇵 | Unser Epic Climb im B-Pump",
+    "published_at": "2025-06-28T09:45:01Z",
+    "view_count": 418,
+    "like_count": 25,
+    "comment_count": 14,
+    "participants": [
+      "Tasso",
+      "Symeon"
+    ],
+    "boulders": [],
+    "location": {
+      "gym": "None",
+      "country": "Japan"
+    },
+    "is_event": false,
+    "remove_from_elo": true,
+    "annotated": true
+  },
+  {
+    "video_id": "_yCNjOGBc88",
+    "title": "Comeback im Boulder-Stil! ‍️ Moritz ist zurück – Steinbock Nürnberg wird zur Boulder-Arena!",
+    "published_at": "2025-06-20T22:00:57Z",
+    "view_count": 506,
+    "like_count": 22,
+    "comment_count": 11,
+    "participants": [
+      "Richi",
+      "Tasso",
+      "Andre"
+    ],
+    "boulders": [
+      {
+        "difficulty": "4",
+        "color": "Purple",
+        "performances": {
+          "Richi": "Top",
+          "Tasso": "Top",
+          "Andre": "Top"
+        }
+      },
+      {
+        "difficulty": "5",
+        "color": "Red",
+        "performances": {
+          "Richi": "Flash",
+          "Tasso": "Flash",
+          "Andre": "Flash"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "White",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Red",
+        "performances": {
+          "Richi": "Fail",
+          "Tasso": "Top",
+          "Andre": "Fail"
+        }
+      }
+    ],
+    "location": {
+      "gym": "der Steinbock Nuremberg",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "hc1eaMW0kOg",
+    "title": "Vier Freunde, ein Ziel: Wer gewinnt das Boulder-Battle im Steinbock Erlangen? ‍️",
+    "published_at": "2025-06-14T09:45:03Z",
+    "view_count": 422,
+    "like_count": 24,
+    "comment_count": 23,
+    "participants": [
+      "Richi",
+      "Alex",
+      "Tasso",
+      "Andre"
+    ],
+    "boulders": [
+      {
+        "difficulty": "5",
+        "color": "Black",
+        "performances": {
+          "Richi": "Flash",
+          "Alex": "Flash",
+          "Tasso": "Top",
+          "Andre": "Top"
+        }
+      },
+      {
+        "difficulty": "5",
+        "color": "Green",
+        "performances": {
+          "Richi": "Fail",
+          "Alex": "Top",
+          "Tasso": "Fail",
+          "Andre": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Black",
+        "performances": {
+          "Richi": "Fail",
+          "Alex": "Top",
+          "Tasso": "Fail",
+          "Andre": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Blue",
+        "performances": {
+          "Richi": "Fail",
+          "Alex": "Top",
+          "Tasso": "Fail",
+          "Andre": "Fail"
+        }
+      }
+    ],
+    "location": {
+      "gym": "der Steinbock Erlangen",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "8TDNFhTurLU",
+    "title": "PowerBoulder x Friends: Unsere Freunde stellen sich der ultimativen Boulder-Challenge in München!",
+    "published_at": "2025-06-07T09:45:00Z",
+    "view_count": 467,
+    "like_count": 29,
+    "comment_count": 22,
+    "participants": [
+      "Richi",
+      "Alex",
+      "Tasso",
+      "Koray"
+    ],
+    "boulders": [],
+    "location": {
+      "gym": "Boulderwelt München",
+      "country": "Germany"
+    },
+    "is_event": true,
+    "remove_from_elo": true,
+    "annotated": true
+  },
+  {
+    "video_id": "WwoPKSokz8Y",
+    "title": "Letzter Korea Vlog – Bouldern, Tradition & Abschied ! Vlog",
+    "published_at": "2025-06-05T09:45:05Z",
+    "view_count": 561,
+    "like_count": 16,
+    "comment_count": 3,
+    "participants": [
+      "Tasso"
+    ],
+    "boulders": [],
+    "location": {
+      "gym": "None",
+      "country": "Korea"
+    },
+    "is_event": false,
+    "remove_from_elo": true,
+    "annotated": true
+  },
+  {
+    "video_id": "M6m2m3A1LmE",
+    "title": "3-Mann Boulder Clash!  Wer holt sich den Titel? Kommt das große Comeback?",
+    "published_at": "2025-05-31T09:45:01Z",
+    "view_count": 366,
+    "like_count": 17,
+    "comment_count": 14,
+    "participants": [
+      "Alex",
+      "Tasso",
+      "Seiko"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "White",
+        "performances": {
+          "Alex": "Top",
+          "Tasso": "Fail",
+          "Seiko": "Top"
+        }
+      },
+      {
+        "difficulty": "5",
+        "color": "Black",
+        "performances": {
+          "Alex": "Flash",
+          "Tasso": "Flash",
+          "Seiko": "Flash"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Green",
+        "performances": {
+          "Alex": "Top",
+          "Tasso": "Top",
+          "Seiko": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Red",
+        "performances": {
+          "Alex": "Top",
+          "Tasso": "Fail",
+          "Seiko": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Blue",
+        "performances": {
+          "Alex": "Top",
+          "Tasso": "Fail",
+          "Seiko": "Fail"
+        }
+      }
+    ],
+    "location": {
+      "gym": "der Steinbock Zindorf",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "NBOM2nxruAI",
+    "title": "THECLIMB B – Beste Boulderhalle in Seoul?! + Shopping in Hongdae ‍️ Vlog",
+    "published_at": "2025-05-29T09:45:03Z",
+    "view_count": 230,
+    "like_count": 29,
+    "comment_count": 13,
+    "participants": [
+      "Tasso"
+    ],
+    "boulders": [],
+    "location": {
+      "gym": "None",
+      "country": "Korea"
+    },
+    "is_event": false,
+    "remove_from_elo": true,
+    "annotated": true
+  },
+  {
+    "video_id": "QkiYKV1XlQw",
+    "title": "Zerbrochen im Café Kraft – Mein härtester Boulder-Tag! | Bouldering Competition & Climber Adventure!",
+    "published_at": "2025-05-24T09:45:01Z",
+    "view_count": 601,
+    "like_count": 25,
+    "comment_count": 15,
+    "participants": [
+      "Tasso",
+      "Seiko"
+    ],
+    "boulders": [
+      {
+        "difficulty": "5",
+        "color": "Blue",
+        "performances": {
+          "Tasso": "Top",
+          "Seiko": "Flash"
+        }
+      },
+      {
+        "difficulty": "5",
+        "color": "Black",
+        "performances": {
+          "Tasso": "Flash",
+          "Seiko": "Flash"
+        }
+      },
+      {
+        "difficulty": "5",
+        "color": "Blue",
+        "performances": {
+          "Tasso": "Fail",
+          "Seiko": "Flash"
+        }
+      },
+      {
+        "difficulty": "5",
+        "color": "White",
+        "performances": {
+          "Tasso": "Flash",
+          "Seiko": "Flash"
+        }
+      }
+    ],
+    "location": {
+      "gym": "CafeKraft",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "1SBl48BWXOo",
+    "title": "Walking in Seoul Korea  Mit Mama unterwegs: Lotte Tower, Gangnam & Pokémon in Seoul!  Vlog",
+    "published_at": "2025-05-22T16:00:04Z",
+    "view_count": 154,
+    "like_count": 16,
+    "comment_count": 5,
+    "participants": [
+      "Tasso"
+    ],
+    "boulders": [],
+    "location": {
+      "gym": "None",
+      "country": "Korea"
+    },
+    "is_event": false,
+    "remove_from_elo": true,
+    "annotated": true
+  },
+  {
+    "video_id": "8yzj31oOMPk",
+    "title": "EIN TAG IN SEOUL: N Seoul Tower, Myeongdong  & Bouldern ! | Korea Vlog",
+    "published_at": "2025-05-18T11:00:12Z",
+    "view_count": 288,
+    "like_count": 22,
+    "comment_count": 13,
+    "participants": [
+      "Tasso"
+    ],
+    "boulders": [],
+    "location": {
+      "gym": "None",
+      "country": "Korea"
+    },
+    "is_event": false,
+    "remove_from_elo": true,
+    "annotated": true
+  },
+  {
+    "video_id": "oCpa2lOFUvg",
+    "title": "ICH ZEIGE MEINER MAMA KOREA  | Ankunft in SEOUL & HONGDAE Vibes | Korea Vlog",
+    "published_at": "2025-05-17T15:30:32Z",
+    "view_count": 301,
+    "like_count": 24,
+    "comment_count": 13,
+    "participants": [
+      "Tasso"
+    ],
+    "boulders": [],
+    "location": {
+      "gym": "None",
+      "country": "Korea"
+    },
+    "is_event": false,
+    "remove_from_elo": true,
+    "annotated": true
+  },
+  {
+    "video_id": "NrnIfmeBDhU",
+    "title": "Platz 1... aber verdient?!  | Unser Boulder-Competition im Steinbock",
+    "published_at": "2025-05-10T09:45:03Z",
+    "view_count": 772,
+    "like_count": 29,
+    "comment_count": 18,
+    "participants": [
+      "Richi",
+      "Alex",
+      "Tasso",
+      "Seiko"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Green",
+        "performances": {
+          "Richi": "Flash",
+          "Alex": "Flash",
+          "Tasso": "Fail",
+          "Seiko": "Flash"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "White",
+        "performances": {
+          "Richi": "Fail",
+          "Alex": "Top",
+          "Tasso": "Fail",
+          "Seiko": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Pink",
+        "performances": {
+          "Richi": "Fail",
+          "Alex": "Top",
+          "Tasso": "Fail",
+          "Seiko": "Fail"
+        }
+      },
+      {
+        "difficulty": "6",
+        "color": "Red",
+        "performances": {
+          "Richi": "Flash",
+          "Alex": "Flash",
+          "Tasso": "Flash",
+          "Seiko": "Top"
+        }
+      }
+    ],
+    "location": {
+      "gym": "der Steinbock Nuremberg",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "cMl12DS0yKg",
+    "title": "Er hat’s echt geschafft!? Niemand hat damit gerechnet… Boulder Competition im E4",
+    "published_at": "2025-05-03T09:45:03Z",
+    "view_count": 705,
+    "like_count": 33,
+    "comment_count": 18,
+    "participants": [
+      "Alex",
+      "Tasso",
+      "Andre",
+      "Seiko",
+      "Koray"
+    ],
+    "boulders": [
+      {
+        "difficulty": "6",
+        "color": "Orange",
+        "performances": {
+          "Alex": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Seiko": "Fail",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "5",
+        "color": "Black",
+        "performances": {
+          "Alex": "Flash",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Seiko": "Fail",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "5",
+        "color": "Green",
+        "performances": {
+          "Alex": "Top",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Seiko": "Top",
+          "Koray": "Fail"
+        }
+      },
+      {
+        "difficulty": "5",
+        "color": "Green",
+        "performances": {
+          "Alex": "Fail",
+          "Tasso": "Fail",
+          "Andre": "Fail",
+          "Seiko": "Fail",
+          "Koray": "Fail"
+        }
+      }
+    ],
+    "location": {
+      "gym": "e4",
+      "country": "Germany"
+    },
+    "is_event": false,
+    "remove_from_elo": false,
+    "annotated": true
+  },
+  {
+    "video_id": "VjLj6ZHAHQ0",
+    "title": "UNSERE FIBO REISE eskaliert komplett!  Challenges, Stars & Muskelkater des Todes!",
+    "published_at": "2025-04-19T09:45:04Z",
+    "view_count": 449,
+    "like_count": 32,
+    "comment_count": 28,
+    "participants": [],
+    "boulders": [],
+    "location": {
+      "gym": null,
+      "country": null
+    },
+    "is_event": true,
+    "remove_from_elo": true,
+    "annotated": true
+  }
+]

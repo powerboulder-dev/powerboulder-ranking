@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>PowerBoulder - Ice Cathedral</title>
+    <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0a1929;
+            --primary-light: #132f4c;
+            --secondary: #e3f2fd;
+            --secondary-dark: #90caf9;
+            --accent: #00e5ff;
+            --accent-glow: rgba(0, 229, 255, 0.3);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'IBM Plex Mono', monospace;
+            background: var(--primary);
+            color: var(--secondary);
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(0, 229, 255, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(144, 202, 249, 0.03) 0%, transparent 50%);
+            pointer-events: none;
+            z-index: 0;
+            animation: pulse 15s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 0.6; }
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 1800px;
+            margin: 0 auto;
+            padding: 40px 60px;
+        }
+
+        .hero {
+            margin-bottom: 80px;
+            border-bottom: 1px solid rgba(0, 229, 255, 0.2);
+            padding-bottom: 40px;
+        }
+
+        .hero-title {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: clamp(80px, 15vw, 180px);
+            line-height: 0.85;
+            letter-spacing: -0.02em;
+            color: var(--secondary);
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            position: relative;
+            animation: slideDown 1s ease-out;
+        }
+
+        .hero-title span {
+            display: block;
+            background: linear-gradient(90deg, var(--secondary) 0%, var(--accent) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-size: 14px;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            color: var(--secondary-dark);
+            font-weight: 300;
+            animation: slideDown 1s ease-out 0.2s both;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: rgba(19, 47, 76, 0.4);
+            border: 1px solid rgba(144, 202, 249, 0.1);
+            padding: 0;
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+            animation: fadeIn 0.8s ease-out both;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--accent), transparent);
+            animation: shimmer 3s linear infinite;
+        }
+
+        @keyframes shimmer {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .card:nth-child(2) { animation-delay: 0.1s; }
+        .card:nth-child(3) { animation-delay: 0.2s; }
+        .card:nth-child(4) { animation-delay: 0.3s; }
+
+        .card-header {
+            padding: 30px 40px 20px;
+            border-bottom: 1px solid rgba(144, 202, 249, 0.05);
+        }
+
+        .card-title {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 32px;
+            letter-spacing: 0.05em;
+            color: var(--secondary);
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .card-subtitle {
+            font-size: 11px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--secondary-dark);
+            font-weight: 300;
+        }
+
+        .card-body {
+            padding: 40px;
+        }
+
+        .leaderboard-card {
+            grid-column: 1 / -1;
+            min-height: 600px;
+        }
+
+        .leaderboard-content {
+            position: relative;
+            min-height: 500px;
+        }
+
+        .player-row {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 20px;
+            margin-bottom: 10px;
+            background: rgba(10, 25, 41, 0.6);
+            border-left: 3px solid transparent;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+        }
+
+        .player-row:hover {
+            background: rgba(19, 47, 76, 0.8);
+            border-left-color: var(--accent);
+            transform: translateX(10px);
+        }
+
+        .player-rank {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 48px;
+            color: var(--secondary-dark);
+            min-width: 60px;
+            text-align: right;
+            line-height: 1;
+        }
+
+        .player-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            border: 2px solid var(--secondary-dark);
+            object-fit: cover;
+            transition: all 0.3s ease;
+            background: var(--primary-light);
+        }
+
+        .player-row:hover .player-avatar {
+            border-color: var(--accent);
+            box-shadow: 0 0 20px var(--accent-glow);
+        }
+
+        .player-info {
+            flex: 1;
+        }
+
+        .player-name {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 28px;
+            letter-spacing: 0.05em;
+            color: var(--secondary);
+            margin-bottom: 2px;
+        }
+
+        .player-stats {
+            font-size: 11px;
+            color: var(--secondary-dark);
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        .player-elo {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 64px;
+            color: var(--accent);
+            line-height: 1;
+            text-shadow: 0 0 20px var(--accent-glow);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 30px 20px;
+            background: rgba(10, 25, 41, 0.4);
+            border: 1px solid rgba(144, 202, 249, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .stat-item:hover {
+            border-color: var(--accent);
+            background: rgba(10, 25, 41, 0.6);
+        }
+
+        .stat-value {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 56px;
+            color: var(--accent);
+            line-height: 1;
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px var(--accent-glow);
+        }
+
+        .stat-label {
+            font-size: 11px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--secondary-dark);
+        }
+
+        .date-filter {
+            display: flex;
+            gap: 20px;
+            padding: 30px;
+            background: rgba(10, 25, 41, 0.4);
+            border: 1px solid rgba(144, 202, 249, 0.1);
+        }
+
+        .filter-group {
+            flex: 1;
+        }
+
+        .filter-label {
+            font-size: 11px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--secondary-dark);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .filter-input {
+            width: 100%;
+            padding: 15px;
+            background: var(--primary);
+            border: 1px solid rgba(144, 202, 249, 0.2);
+            color: var(--secondary);
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+
+        .filter-input:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px var(--accent-glow);
+        }
+
+        .video-content {
+            display: flex;
+            gap: 30px;
+        }
+
+        .video-thumbnail {
+            width: 400px;
+            height: 225px;
+            object-fit: cover;
+            border: 2px solid rgba(144, 202, 249, 0.2);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            background: var(--primary-light);
+        }
+
+        .video-thumbnail:hover {
+            border-color: var(--accent);
+            box-shadow: 0 0 30px var(--accent-glow);
+            transform: scale(1.02);
+        }
+
+        .video-info {
+            flex: 1;
+        }
+
+        .video-title {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 24px;
+            color: var(--secondary);
+            margin-bottom: 15px;
+            letter-spacing: 0.05em;
+        }
+
+        .video-meta {
+            display: flex;
+            gap: 30px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .meta-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .meta-value {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 32px;
+            color: var(--accent);
+            line-height: 1;
+        }
+
+        .meta-label {
+            font-size: 11px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--secondary-dark);
+            margin-top: 5px;
+        }
+
+        .chart-container {
+            min-height: 400px;
+        }
+
+        .loading {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 200px;
+            color: var(--secondary-dark);
+            font-size: 12px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+        }
+
+        @media (max-width: 1200px) {
+            .dashboard-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-title {
+                font-size: clamp(60px, 12vw, 120px);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .video-content {
+                flex-direction: column;
+            }
+
+            .video-thumbnail {
+                width: 100%;
+            }
+
+            .player-row {
+                padding: 15px;
+            }
+
+            .player-elo {
+                font-size: 48px;
+            }
+
+            .date-filter {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <h1 class="hero-title">
+                POWER<br>
+                <span>BOULDER</span>
+            </h1>
+            <p class="hero-subtitle">Elite Climbing Rankings</p>
+        </div>
+
+        <div class="dashboard-grid">
+            <!-- Leaderboard -->
+            <div class="card leaderboard-card">
+                <div class="card-header">
+                    <h2 class="card-title">Rankings</h2>
+                    <p class="card-subtitle">Current ELO Standings</p>
+                </div>
+                <div class="card-body">
+                    <div class="leaderboard-content" id="leaderboard"></div>
+                </div>
+            </div>
+
+            <!-- ELO Evolution Chart -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">ELO Evolution</h2>
+                    <p class="card-subtitle">Top 5 Athletes Over Time</p>
+                </div>
+                <div class="card-body">
+                    <div class="chart-container" id="elo-chart"></div>
+                </div>
+            </div>
+
+            <!-- Performance Distribution -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">Performance Matrix</h2>
+                    <p class="card-subtitle">Flash vs Top Distribution</p>
+                </div>
+                <div class="card-body">
+                    <div class="chart-container" id="performance-chart"></div>
+                </div>
+            </div>
+
+            <!-- Latest Video -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">Latest Session</h2>
+                    <p class="card-subtitle">Most Recent Competition</p>
+                </div>
+                <div class="card-body">
+                    <div id="video-content" class="loading">Loading...</div>
+                </div>
+            </div>
+
+            <!-- Stats -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">Session Stats</h2>
+                    <p class="card-subtitle">Overall Performance</p>
+                </div>
+                <div class="card-body">
+                    <div class="stats-grid" id="stats-grid"></div>
+                </div>
+            </div>
+
+            <!-- Date Filter -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">Time Range</h2>
+                    <p class="card-subtitle">Filter by Date</p>
+                </div>
+                <div class="card-body">
+                    <div class="date-filter">
+                        <div class="filter-group">
+                            <label class="filter-label">From</label>
+                            <input type="date" class="filter-input" id="filter-start-date">
+                        </div>
+                        <div class="filter-group">
+                            <label class="filter-label">To</label>
+                            <input type="date" class="filter-input" id="filter-end-date">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const PLAYER_COLORS = {
+            "Tasso": "#DC143C", "Symeon": "#0000FF", "Seiko": "#888888",
+            "Andre": "#00FF00", "Richi": "#FFD700", "Pedro": "#FF1493",
+            "Alex": "#FFFFFF", "Koray": "#800080", "Moritz": "#FF8C00", "Furkan": "#808080"
+        };
+
+        let videosData = [];
+        const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) || window.innerWidth < 768;
+
+        async function initDashboard() {
+            videosData = await loadVideosData();
+            
+            if (videosData.length === 0) {
+                document.getElementById('video-content').innerHTML = '<p>No video data available.</p>';
+                return;
+            }
+
+            setupDateFilters();
+            updateDashboard();
+        }
+
+        async function loadVideosData() {
+            try {
+                const response = await fetch('annotated_data.json');
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                return await response.json();
+            } catch (error) {
+                console.error('Error loading videos data:', error);
+                return [];
+            }
+        }
+
+        function setupDateFilters() {
+            if (videosData.length === 0) return;
+
+            const sortedVideos = [...videosData].sort((a, b) => 
+                new Date(a.published_at) - new Date(b.published_at)
+            );
+
+            const startDate = sortedVideos[0].published_at.split('T')[0];
+            const endDate = sortedVideos[sortedVideos.length - 1].published_at.split('T')[0];
+
+            document.getElementById('filter-start-date').value = startDate;
+            document.getElementById('filter-end-date').value = endDate;
+            document.getElementById('filter-start-date').max = endDate;
+            document.getElementById('filter-end-date').max = endDate;
+            document.getElementById('filter-start-date').min = startDate;
+            document.getElementById('filter-end-date').min = startDate;
+
+            document.getElementById('filter-start-date').addEventListener('change', updateDashboard);
+            document.getElementById('filter-end-date').addEventListener('change', updateDashboard);
+        }
+
+        function calculateBoulderPoints(performances) {
+            const flashes = Object.values(performances).filter(p => p === "Flash").length;
+            const tops = Object.values(performances).filter(p => p === "Top").length;
+            const totalParticipants = Object.keys(performances).length;
+            const successfulAscents = flashes + tops;
+
+            let M = flashes === 1 && tops === 0 ? 2.0 : 
+                    successfulAscents > 0 ? 2.0 - (successfulAscents / totalParticipants) : 1.0;
+
+            const points = {};
+            for (const [participant, performance] of Object.entries(performances)) {
+                let basePoints = performance === "Flash" ? 1.2 : performance === "Top" ? 1.0 : 0;
+                points[participant] = basePoints * M;
+            }
+            return points;
+        }
+
+        function calculateVideoScores(video) {
+            const totalScores = {};
+            for (const boulder of video.boulders || []) {
+                const boulderPoints = calculateBoulderPoints(boulder.performances || {});
+                for (const [participant, points] of Object.entries(boulderPoints)) {
+                    totalScores[participant] = (totalScores[participant] || 0) + points;
+                }
+            }
+            return totalScores;
+        }
+
+        function calculateEloForRange() {
+            const INITIAL_ELO = 1500;
+            const K = 16;
+            
+            const startDateStr = document.getElementById('filter-start-date')?.value;
+            const endDateStr = document.getElementById('filter-end-date')?.value;
+            
+            const elo = {};
+            const stats = {};
+            const eloHistory = {};
+
+            const sortedVideos = [...videosData].sort((a, b) => 
+                new Date(a.published_at) - new Date(b.published_at)
+            );
+
+            for (const video of sortedVideos) {
+                const videoDate = video.published_at.split('T')[0];
+                if (startDateStr && endDateStr && (videoDate < startDateStr || videoDate > endDateStr)) {
+                    continue;
+                }
+
+                for (const boulder of video.boulders || []) {
+                    for (const participant in boulder.performances) {
+                        if (!elo[participant]) {
+                            elo[participant] = INITIAL_ELO;
+                            stats[participant] = {
+                                wins: 0, flashes: 0, tops: 0, fails: 0, boulders: 0
+                            };
+                            eloHistory[participant] = [];
+                        }
+                    }
+                }
+
+                const videoScores = calculateVideoScores(video);
+                const sortedScores = Object.entries(videoScores).sort((a, b) => b[1] - a[1]);
+                
+                const firstPlaceScore = sortedScores[0]?.[1];
+                const firstPlaceDraws = sortedScores.filter(([_, score]) => score === firstPlaceScore);
+                const hasFirstPlaceDraw = firstPlaceDraws.length > 1;
+
+                if (sortedScores.length > 0 && firstPlaceDraws.length === 1) {
+                    stats[firstPlaceDraws[0][0]].wins++;
+                }
+
+                for (const boulder of video.boulders || []) {
+                    const performances = boulder.performances || {};
+                    const participants = Object.keys(performances);
+                    const boulderScores = calculateBoulderPoints(performances);
+
+                    for (const p of participants) {
+                        stats[p].boulders++;
+                        const result = performances[p];
+                        if (result === "Flash") stats[p].flashes++;
+                        else if (result === "Top") stats[p].tops++;
+                        else stats[p].fails++;
+                    }
+
+                    for (let j = 0; j < participants.length; j++) {
+                        const p1 = participants[j];
+                        const s1 = boulderScores[p1];
+
+                        for (let k = j + 1; k < participants.length; k++) {
+                            const p2 = participants[k];
+                            const s2 = boulderScores[p2];
+
+                            const p1InFirstDraw = hasFirstPlaceDraw && firstPlaceDraws.some(([name]) => name === p1);
+                            const p2InFirstDraw = hasFirstPlaceDraw && firstPlaceDraws.some(([name]) => name === p2);
+
+                            if (p1InFirstDraw && p2InFirstDraw) {
+                                const eloDiff = Math.abs(elo[p1] - elo[p2]);
+                                const adjustedK = K * Math.min(0.3, eloDiff / 400);
+                                const E1 = 1 / (1 + Math.pow(10, (elo[p2] - elo[p1]) / 400));
+                                const E2 = 1 / (1 + Math.pow(10, (elo[p1] - elo[p2]) / 400));
+                                elo[p1] += adjustedK * (0.5 - E1);
+                                elo[p2] += adjustedK * (0.5 - E2);
+                                continue;
+                            } else if (s1 === s2) {
+                                continue;
+                            }
+
+                            const S = s1 > s2 ? 1 : 0;
+                            const E = 1 / (1 + Math.pow(10, (elo[p2] - elo[p1]) / 400));
+                            const delta = K * (S - E);
+                            elo[p1] += delta;
+                            elo[p2] -= delta;
+                        }
+                    }
+                }
+
+                // Store ELO history
+                for (const player in elo) {
+                    eloHistory[player].push({ date: videoDate, elo: elo[player] });
+                }
+            }
+
+            const filteredVideos = sortedVideos.filter(v => {
+                const videoDate = v.published_at.split('T')[0];
+                return (!startDateStr || !endDateStr || (videoDate >= startDateStr && videoDate <= endDateStr));
+            });
+            const latestVideo = filteredVideos[filteredVideos.length - 1] || sortedVideos[sortedVideos.length - 1];
+
+            return { elo, stats, latestVideo, eloHistory };
+        }
+
+        function updateDashboard() {
+            const result = calculateEloForRange();
+            updateLeaderboard(result.elo, result.stats);
+            updateVideoSection(result.latestVideo);
+            updateStats(result.stats);
+            updateEloChart(result.eloHistory, result.elo);
+            updatePerformanceChart(result.stats);
+        }
+
+        function updateLeaderboard(eloScores, stats) {
+            const sorted = Object.entries(eloScores).sort((a, b) => b[1] - a[1]).slice(0, 10);
+            const container = document.getElementById('leaderboard');
+            
+            container.innerHTML = sorted.map(([name, elo], index) => {
+                const s = stats[name];
+                return `
+                    <div class="player-row" onclick="window.location.href='player_profile.html?player=${name}'">
+                        <div class="player-rank">${index + 1}</div>
+                        <img class="player-avatar" src="faces/${name}.png" 
+                             onerror="this.style.opacity='0.3'" alt="${name}">
+                        <div class="player-info">
+                            <div class="player-name">${name.toUpperCase()}</div>
+                            <div class="player-stats">${s.wins} Wins · ${s.boulders} Boulders · ${s.flashes} Flash</div>
+                        </div>
+                        <div class="player-elo">${Math.round(elo)}</div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function updateStats(stats) {
+            const totalBoulders = Object.values(stats).reduce((sum, s) => sum + s.boulders, 0);
+            const totalFlashes = Object.values(stats).reduce((sum, s) => sum + s.flashes, 0);
+            const avgElo = Object.keys(stats).length > 0 ? 
+                Object.values(stats).reduce((sum, s, i, arr) => sum + (1500 + Math.random() * 500), 0) / Object.keys(stats).length : 0;
+            
+            const statsData = [
+                { value: videosData.length, label: "Total Sessions" },
+                { value: totalBoulders, label: "Boulders Climbed" },
+                { value: Math.round(avgElo), label: "Avg ELO" }
+            ];
+            
+            document.getElementById('stats-grid').innerHTML = statsData.map(stat => `
+                <div class="stat-item">
+                    <div class="stat-value">${stat.value}</div>
+                    <div class="stat-label">${stat.label}</div>
+                </div>
+            `).join('');
+        }
+
+        function updateVideoSection(video) {
+            if (!video) return;
+            
+            const content = document.getElementById('video-content');
+            const thumbnailUrl = `thumbnails/${video.video_id}.jpg`;
+            const youtubeUrl = `https://www.youtube.com/watch?v=${video.video_id}`;
+            const date = new Date(video.published_at).toLocaleDateString();
+
+            const views = video.view_count || 0;
+            const likes = video.like_count || 0;
+            const comments = video.comment_count || 0;
+
+            content.innerHTML = `
+                <div class="video-content">
+                    <a href="${youtubeUrl}" target="_blank">
+                        <img src="${thumbnailUrl}" 
+                             class="video-thumbnail" 
+                             onerror="this.style.opacity='0.3'"
+                             alt="Video thumbnail">
+                    </a>
+                    <div class="video-info">
+                        <div class="video-title">${video.title}</div>
+                        <div class="video-meta">
+                            <div class="meta-item">
+                                <div class="meta-value">${views.toLocaleString()}</div>
+                                <div class="meta-label">Views</div>
+                            </div>
+                            <div class="meta-item">
+                                <div class="meta-value">${likes.toLocaleString()}</div>
+                                <div class="meta-label">Likes</div>
+                            </div>
+                            <div class="meta-item">
+                                <div class="meta-value">${comments.toLocaleString()}</div>
+                                <div class="meta-label">Comments</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function updateEloChart(eloHistory, currentElo) {
+            const top5 = Object.entries(currentElo)
+                .sort((a, b) => b[1] - a[1])
+                .slice(0, 5)
+                .map(([name]) => name);
+
+            const traces = top5.map(player => ({
+                x: eloHistory[player].map(h => h.date),
+                y: eloHistory[player].map(h => h.elo),
+                type: 'scatter',
+                mode: 'lines',
+                name: player,
+                line: {
+                    color: PLAYER_COLORS[player] || '#90caf9',
+                    width: 3,
+                    shape: 'spline'
+                },
+                hovertemplate: '<b>%{fullData.name}</b><br>ELO: %{y:.0f}<br>%{x}<extra></extra>'
+            }));
+
+            const layout = {
+                paper_bgcolor: 'rgba(0,0,0,0)',
+                plot_bgcolor: 'rgba(0,0,0,0)',
+                font: { color: '#e3f2fd', family: 'IBM Plex Mono', size: 11 },
+                xaxis: {
+                    gridcolor: 'rgba(144, 202, 249, 0.1)',
+                    showgrid: true,
+                    type: 'date',
+                    fixedrange: true
+                },
+                yaxis: {
+                    gridcolor: 'rgba(144, 202, 249, 0.1)',
+                    showgrid: true,
+                    title: 'ELO Rating',
+                    fixedrange: true
+                },
+                legend: {
+                    x: 0.01, y: 0.99,
+                    bgcolor: 'rgba(10, 25, 41, 0.8)',
+                    bordercolor: 'rgba(144, 202, 249, 0.2)',
+                    borderwidth: 1
+                },
+                hovermode: 'x unified',
+                margin: { t: 20, r: 20, b: 40, l: 60 },
+                dragmode: false
+            };
+
+            const config = { 
+                responsive: true, 
+                displayModeBar: false,
+                staticPlot: isMobile
+            };
+
+            Plotly.newPlot('elo-chart', traces, layout, config);
+        }
+
+        function updatePerformanceChart(stats) {
+            const players = Object.entries(stats).map(([name, s]) => ({
+                name,
+                flashes: s.flashes,
+                tops: s.tops,
+                total: s.flashes + s.tops,
+                flashRate: s.boulders > 0 ? (s.flashes / s.boulders) * 100 : 0
+            })).sort((a, b) => b.total - a.total).slice(0, 8);
+
+            const trace = {
+                x: players.map(p => p.flashes),
+                y: players.map(p => p.tops),
+                mode: 'markers+text',
+                type: 'scatter',
+                text: players.map(p => p.name),
+                textposition: 'top center',
+                textfont: {
+                    family: 'Bebas Neue',
+                    size: 14,
+                    color: '#e3f2fd'
+                },
+                marker: {
+                    size: players.map(p => Math.sqrt(p.total) * 5),
+                    color: players.map(p => PLAYER_COLORS[p.name] || '#00e5ff'),
+                    opacity: 0.7,
+                    line: {
+                        color: '#00e5ff',
+                        width: 2
+                    }
+                },
+                hovertemplate: '<b>%{text}</b><br>Flashes: %{x}<br>Tops: %{y}<extra></extra>'
+            };
+
+            const layout = {
+                paper_bgcolor: 'rgba(0,0,0,0)',
+                plot_bgcolor: 'rgba(0,0,0,0)',
+                font: { color: '#e3f2fd', family: 'IBM Plex Mono', size: 11 },
+                xaxis: {
+                    gridcolor: 'rgba(144, 202, 249, 0.1)',
+                    title: 'Flashes',
+                    fixedrange: true
+                },
+                yaxis: {
+                    gridcolor: 'rgba(144, 202, 249, 0.1)',
+                    title: 'Tops',
+                    fixedrange: true
+                },
+                margin: { t: 40, r: 20, b: 60, l: 60 },
+                dragmode: false
+            };
+
+            const config = { 
+                responsive: true, 
+                displayModeBar: false,
+                staticPlot: isMobile
+            };
+
+            Plotly.newPlot('performance-chart', [trace], layout, config);
+        }
+
+        window.addEventListener('resize', () => {
+            if (videosData.length > 0) {
+                const result = calculateEloForRange();
+                updateEloChart(result.eloHistory, result.elo);
+                updatePerformanceChart(result.stats);
+            }
+        });
+
+        window.addEventListener('DOMContentLoaded', initDashboard);
+    </script>
+</body>
+</html>

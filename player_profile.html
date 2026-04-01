@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Player Profilel</title>
+    <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0a1929;
+            --primary-light: #132f4c;
+            --secondary: #e3f2fd;
+            --secondary-dark: #90caf9;
+            --accent: #00e5ff;
+            --accent-glow: rgba(0, 229, 255, 0.3);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'IBM Plex Mono', monospace;
+            background: var(--primary);
+            color: var(--secondary);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(0, 229, 255, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(144, 202, 249, 0.03) 0%, transparent 50%);
+            pointer-events: none;
+            z-index: 0;
+            animation: pulse 15s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 0.6; }
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-bottom: 20px;
+            padding: 12px 24px;
+            background: rgba(19, 47, 76, 0.6);
+            border: 1px solid rgba(144, 202, 249, 0.2);
+            color: var(--secondary);
+            text-decoration: none;
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 16px;
+            letter-spacing: 0.1em;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+        }
+
+        .back-button:hover {
+            background: rgba(19, 47, 76, 0.8);
+            border-color: var(--accent);
+            box-shadow: 0 0 20px var(--accent-glow);
+        }
+
+        /* Hero Card */
+        .hero-card {
+            background: rgba(19, 47, 76, 0.4);
+            border: 1px solid rgba(144, 202, 249, 0.1);
+            backdrop-filter: blur(10px);
+            margin-bottom: 30px;
+            position: relative;
+            overflow: hidden;
+            min-height: 300px;
+            display: flex;
+            align-items: center;
+            padding: 50px;
+        }
+
+        .hero-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--accent), transparent);
+            animation: shimmer 3s linear infinite;
+        }
+
+        @keyframes shimmer {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+
+        .hero-content {
+            flex: 1;
+            z-index: 2;
+        }
+
+        .player-name-large {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: clamp(60px, 10vw, 120px);
+            line-height: 0.9;
+            color: var(--secondary);
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, var(--secondary) 0%, var(--accent) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .player-meta {
+            display: flex;
+            gap: 40px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .meta-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .meta-label {
+            font-size: 11px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--secondary-dark);
+            margin-bottom: 5px;
+        }
+
+        .meta-value {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 32px;
+            color: var(--accent);
+            line-height: 1;
+        }
+
+        .player-photo-bg {
+            position: absolute;
+            right: 0;
+            top: 0;
+            bottom: 0;
+            width: 40%;
+            object-fit: cover;
+            opacity: 0.2;
+            z-index: 1;
+            mask-image: linear-gradient(to left, black 0%, transparent 100%);
+        }
+
+        /* Grid Layout */
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .section {
+            background: rgba(19, 47, 76, 0.4);
+            border: 1px solid rgba(144, 202, 249, 0.1);
+            backdrop-filter: blur(10px);
+            overflow: hidden;
+        }
+
+        .section-full {
+            grid-column: 1 / -1;
+        }
+
+        .section-header {
+            padding: 25px 35px;
+            border-bottom: 1px solid rgba(144, 202, 249, 0.05);
+        }
+
+        .section-title {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 28px;
+            letter-spacing: 0.05em;
+            color: var(--secondary);
+            text-transform: uppercase;
+        }
+
+        .section-subtitle {
+            font-size: 11px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--secondary-dark);
+            margin-top: 5px;
+        }
+
+        .section-body {
+            padding: 35px;
+        }
+
+        /* Stats Grid */
+        .stats-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .stat-box {
+            text-align: center;
+            padding: 20px;
+            background: rgba(10, 25, 41, 0.4);
+            border: 1px solid rgba(144, 202, 249, 0.1);
+        }
+
+        .stat-box-value {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 42px;
+            color: var(--accent);
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .stat-box-label {
+            font-size: 10px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--secondary-dark);
+        }
+
+        /* Date Filter */
+        .date-filter {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .date-input-group {
+            flex: 1;
+        }
+
+        .date-label {
+            font-size: 11px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--secondary-dark);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .date-input {
+            width: 100%;
+            padding: 12px;
+            background: var(--primary);
+            border: 1px solid rgba(144, 202, 249, 0.2);
+            color: var(--secondary);
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 13px;
+        }
+
+        .date-input:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px var(--accent-glow);
+        }
+
+        /* Charts */
+        .chart-container {
+            min-height: 350px;
+        }
+
+        /* Match History */
+        .match-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .match-card {
+            display: grid;
+            grid-template-columns: 80px 100px 1fr 180px;
+            gap: 20px;
+            align-items: center;
+            padding: 20px;
+            background: rgba(10, 25, 41, 0.6);
+            border-left: 3px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .match-card:hover {
+            border-left-color: var(--accent);
+            background: rgba(19, 47, 76, 0.8);
+        }
+
+        .match-thumb {
+            width: 80px;
+            height: 45px;
+            object-fit: cover;
+            border: 1px solid rgba(144, 202, 249, 0.2);
+            cursor: pointer;
+            background: var(--primary-light);
+        }
+
+        .match-thumb:hover {
+            border-color: var(--accent);
+        }
+
+        .match-placement {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 36px;
+            text-align: center;
+            line-height: 1;
+        }
+
+        .placement-1st { color: #FFD700; }
+        .placement-2nd { color: #C0C0C0; }
+        .placement-3rd { color: #CD7F32; }
+        .placement-other { color: var(--secondary-dark); }
+
+        .match-info {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .match-title {
+            font-size: 14px;
+            color: var(--secondary);
+            font-weight: 600;
+        }
+
+        .match-date {
+            font-size: 11px;
+            color: var(--secondary-dark);
+            letter-spacing: 0.1em;
+        }
+
+        .match-stats {
+            display: flex;
+            gap: 15px;
+            justify-content: flex-end;
+        }
+
+        .match-stat {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .match-stat-value {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 24px;
+            line-height: 1;
+        }
+
+        .stat-flash { color: #FFD700; }
+        .stat-top { color: #4ade80; }
+        .stat-fail { color: #dc2626; }
+        .stat-elo { color: var(--accent); }
+
+        .match-stat-label {
+            font-size: 9px;
+            color: var(--secondary-dark);
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        /* Opponent Selector */
+        .opponent-selector {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .opponent-label {
+            font-size: 12px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--secondary-dark);
+        }
+
+        .opponent-select {
+            flex: 1;
+            padding: 12px;
+            background: var(--primary);
+            border: 1px solid rgba(144, 202, 249, 0.2);
+            color: var(--secondary);
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 13px;
+        }
+
+        .opponent-select:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+
+        /* H2H Table */
+        .h2h-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .h2h-table th,
+        .h2h-table td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid rgba(144, 202, 249, 0.1);
+        }
+
+        .h2h-table th {
+            font-size: 11px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--secondary-dark);
+            font-weight: 600;
+        }
+
+        .h2h-table td {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 24px;
+            color: var(--secondary);
+        }
+
+        .loading {
+            text-align: center;
+            padding: 60px;
+            color: var(--secondary-dark);
+            font-size: 12px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+        }
+
+        /* Responsive */
+        @media (max-width: 1200px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-card {
+                padding: 30px 20px;
+            }
+
+            .player-name-large {
+                font-size: clamp(40px, 12vw, 80px);
+            }
+
+            .stats-row {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .match-card {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            .match-thumb {
+                width: 100%;
+                height: auto;
+                aspect-ratio: 16 / 9;
+            }
+
+            .date-filter {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="./index.html" class="back-button">← Back to Rankings</a>
+
+        <!-- Hero Card -->
+        <div class="hero-card">
+            <img class="player-photo-bg" id="player-photo" src="" alt="">
+            <div class="hero-content">
+                <h1 class="player-name-large" id="player-name">LOADING</h1>
+                <div class="player-meta">
+                    <div class="meta-group">
+                        <div class="meta-label">Current ELO</div>
+                        <div class="meta-value" id="current-elo">-</div>
+                    </div>
+                    <div class="meta-group">
+                        <div class="meta-label">Wins</div>
+                        <div class="meta-value" id="total-wins">-</div>
+                    </div>
+                    <div class="meta-group">
+                        <div class="meta-label">Success Rate</div>
+                        <div class="meta-value" id="success-rate">-</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stats Overview -->
+        <div class="section section-full">
+            <div class="section-header">
+                <h2 class="section-title">Performance Stats</h2>
+                <p class="section-subtitle">Overall Statistics</p>
+            </div>
+            <div class="section-body">
+                <div class="stats-row" id="stats-row"></div>
+            </div>
+        </div>
+
+        <div class="content-grid">
+            <!-- ELO Evolution -->
+            <div class="section section-full">
+                <div class="section-header">
+                    <h2 class="section-title">ELO Evolution</h2>
+                    <p class="section-subtitle">Rating Over Time</p>
+                </div>
+                <div class="section-body">
+                    <div class="date-filter">
+                        <div class="date-input-group">
+                            <label class="date-label">From Date</label>
+                            <input type="date" class="date-input" id="filter-start">
+                        </div>
+                        <div class="date-input-group">
+                            <label class="date-label">To Date</label>
+                            <input type="date" class="date-input" id="filter-end">
+                        </div>
+                    </div>
+                    <div class="chart-container" id="elo-chart"></div>
+                </div>
+            </div>
+
+            <!-- Performance Chart -->
+            <div class="section">
+                <div class="section-header">
+                    <h2 class="section-title">Performance Over Time</h2>
+                    <p class="section-subtitle">Cumulative Results</p>
+                </div>
+                <div class="section-body">
+                    <div class="chart-container" id="performance-chart"></div>
+                </div>
+            </div>
+
+            <!-- Boulder Success Rate -->
+            <div class="section">
+                <div class="section-header">
+                    <h2 class="section-title">Boulder Distribution</h2>
+                    <p class="section-subtitle">Result Breakdown</p>
+                </div>
+                <div class="section-body">
+                    <div class="chart-container" id="boulder-chart"></div>
+                </div>
+            </div>
+
+            <!-- Head to Head -->
+            <div class="section section-full">
+                <div class="section-header">
+                    <h2 class="section-title">Head to Head</h2>
+                    <p class="section-subtitle">1v1 Comparison</p>
+                </div>
+                <div class="section-body">
+                    <div class="opponent-selector">
+                        <label class="opponent-label">Select Opponent</label>
+                        <select class="opponent-select" id="opponent-select">
+                            <option value="">Choose a player...</option>
+                        </select>
+                    </div>
+                    <div id="h2h-content"></div>
+                </div>
+            </div>
+
+            <!-- Match History -->
+            <div class="section section-full">
+                <div class="section-header">
+                    <h2 class="section-title">Match History</h2>
+                    <p class="section-subtitle">Recent Sessions</p>
+                </div>
+                <div class="section-body">
+                    <div class="match-list" id="match-history"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="player_profile.js"></script>
+</body>
+</html>
